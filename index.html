@@ -137,56 +137,163 @@
     </header>
     <!-- ====== Header End ====== -->
 
-    <!-- ====== Hero Start ====== -->
+    <!-- ====== Hero Carousel Start ====== -->
     <section class="ud-hero" id="home">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="ud-hero-content wow fadeInUp" data-wow-delay=".2s">
-              <h1 class="ud-hero-title">
-                Open-Source Web Template for SaaS, Startup, Apps, and More
-              </h1>
-              <p class="ud-hero-desc">
-                Multidisciplinary Web Template Built with Your Favourite
-                Technology - HTML Bootstrap, Tailwind and React NextJS.
-              </p>
-              <ul class="ud-hero-buttons">
-                <li>
-                  <a href="https://links.uideck.com/play-bootstrap-download" rel="nofollow noopener" target="_blank" class="ud-main-btn ud-white-btn">
-                    Download Now
-                  </a>
-                </li>
-                <li>
-                  <a href="https://github.com/uideck/play-bootstrap" rel="nofollow noopener" target="_blank" class="ud-main-btn ud-link-btn">
-                    Learn More <i class="lni lni-arrow-right"></i>
-                  </a>
-                </li>
-              </ul>
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <!-- Carousel Items -->
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12">
+                  <div class="ud-hero-content wow fadeInUp" data-wow-delay=".2s">
+                    <h1 class="ud-hero-title">
+                      Open-Source Web Template for SaaS, Startup, Apps, and More
+                    </h1>
+                    <p class="ud-hero-desc">
+                      Multidisciplinary Web Template Built with Your Favourite
+                      Technology - HTML Bootstrap, Tailwind and React NextJS.
+                    </p>
+                    <ul class="ud-hero-buttons">
+                      <li>
+                        <a href="https://links.uideck.com/play-bootstrap-download" rel="nofollow noopener" target="_blank" class="ud-main-btn ud-white-btn">
+                          Download Now
+                        </a>
+                      </li>
+                      <li>
+                        <a href="https://github.com/uideck/play-bootstrap" rel="nofollow noopener" target="_blank" class="ud-main-btn ud-link-btn">
+                          Learn More <i class="lni lni-arrow-right"></i>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="ud-hero-image wow fadeInUp" data-wow-delay=".25s">
+                    <img src="assets/images/hero/hero-image.svg" alt="hero-image" />
+                    <img
+                      src="assets/images/hero/dotted-shape.svg"
+                      alt="shape"
+                      class="shape shape-1"
+                    />
+                    <img
+                      src="assets/images/hero/dotted-shape.svg"
+                      alt="shape"
+                      class="shape shape-2"
+                    />
+                  </div>
+                </div>
+              </div>
             </div>
-            <div
-              class="ud-hero-brands-wrapper wow fadeInUp"
-              data-wow-delay=".3s"
-            >
-              <img src="assets/images/hero/brand.svg" alt="brand" />
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12">
+                  <div class="ud-hero-content wow fadeInUp" data-wow-delay=".2s">
+                    <h1 class="ud-hero-title">
+                      Build Your Next Big Idea with Our Platform
+                    </h1>
+                    <p class="ud-hero-desc">
+                      Create stunning websites and applications with our powerful
+                      and flexible template. Perfect for startups and established businesses.
+                    </p>
+                    <ul class="ud-hero-buttons">
+                      <li>
+                        <a href="javascript:void(0)" class="ud-main-btn ud-white-btn">
+                          Get Started
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#about" class="ud-main-btn ud-link-btn">
+                          Discover More <i class="lni lni-arrow-right"></i>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="ud-hero-image wow fadeInUp" data-wow-delay=".25s">
+                    <img src="assets/images/about/about-image.svg" alt="about-image" />
+                    <img
+                      src="assets/images/hero/dotted-shape.svg"
+                      alt="shape"
+                      class="shape shape-1"
+                    />
+                    <img
+                      src="assets/images/hero/dotted-shape.svg"
+                      alt="shape"
+                      class="shape shape-2"
+                    />
+                  </div>
+                </div>
+              </div>
             </div>
-            <div class="ud-hero-image wow fadeInUp" data-wow-delay=".25s">
-              <img src="assets/images/hero/hero-image.svg" alt="hero-image" />
-              <img
-                src="assets/images/hero/dotted-shape.svg"
-                alt="shape"
-                class="shape shape-1"
-              />
-              <img
-                src="assets/images/hero/dotted-shape.svg"
-                alt="shape"
-                class="shape shape-2"
-              />
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="container">
+              <div class="row">
+                <div class="col-lg-12">
+                  <div class="ud-hero-content wow fadeInUp" data-wow-delay=".2s">
+                    <h1 class="ud-hero-title">
+                      High-Quality Design for Modern Businesses
+                    </h1>
+                    <p class="ud-hero-desc">
+                      Experience the perfect blend of functionality and aesthetics.
+                      Our template provides all essential elements for your success.
+                    </p>
+                    <ul class="ud-hero-buttons">
+                      <li>
+                        <a href="#pricing" class="ud-main-btn ud-white-btn">
+                          View Pricing
+                        </a>
+                      </li>
+                      <li>
+                        <a href="#contact" class="ud-main-btn ud-link-btn">
+                          Contact Us <i class="lni lni-arrow-right"></i>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="ud-hero-image wow fadeInUp" data-wow-delay=".25s">
+                    <img src="assets/images/hero/hero-image.svg" alt="hero-image" />
+                    <img
+                      src="assets/images/hero/dotted-shape.svg"
+                      alt="shape"
+                      class="shape shape-1"
+                    />
+                    <img
+                      src="assets/images/hero/dotted-shape.svg"
+                      alt="shape"
+                      class="shape shape-2"
+                    />
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
       </div>
     </section>
-    <!-- ====== Hero End ====== -->
+    <!-- ====== Hero Carousel End ====== -->
 
     <!-- ====== Features Start ====== -->
     <section id="features" class="ud-features">

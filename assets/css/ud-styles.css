@@ -507,25 +507,18 @@ p {
 /* ===== Hero CSS ===== */
 .ud-hero {
   background: var(--primary-color);
-  padding-top: 180px;
-}
-
-@media only screen and (min-width: 768px) and (max-width: 991px) {
-  .ud-hero {
-    padding-top: 160px;
-  }
-}
-
-@media (max-width: 767px) {
-  .ud-hero {
-    padding-top: 130px;
-  }
+  padding-top: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
 }
 
 .ud-hero-content {
   max-width: 780px;
   margin: auto;
-  margin-bottom: 30px;
+  margin-bottom: 40px;
 }
 
 .ud-hero-content .ud-hero-title {
@@ -658,6 +651,169 @@ p {
 .ud-hero-image .shape.shape-2 {
   top: -20px;
   right: -20px;
+}
+
+/* ===== Hero Carousel CSS ===== */
+#heroCarousel {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  padding: 0;
+  overflow: hidden;
+}
+
+#heroCarousel.carousel-fade .carousel-item {
+  transition: opacity 0.8s ease-in-out !important;
+}
+
+#heroCarousel .carousel-inner {
+  height: 100%;
+  position: relative;
+}
+
+#heroCarousel .carousel-item {
+  min-height: 100vh;
+  height: 100vh;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out !important;
+  will-change: opacity;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+}
+
+#heroCarousel .carousel-item.active {
+  opacity: 1;
+  position: relative;
+}
+
+#heroCarousel .carousel-item.carousel-item-next:not(.carousel-item-start),
+#heroCarousel .carousel-item.active.carousel-item-end {
+  opacity: 0;
+}
+
+#heroCarousel .carousel-item.carousel-item-prev:not(.carousel-item-end),
+#heroCarousel .carousel-item.active.carousel-item-start {
+  opacity: 0;
+}
+
+#heroCarousel .carousel-item .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+#heroCarousel .carousel-item .row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+#heroCarousel .carousel-item .ud-hero-content,
+#heroCarousel .carousel-item .ud-hero-image {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+#heroCarousel .carousel-item .ud-hero-image img {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+}
+
+#heroCarousel .carousel-control-prev,
+#heroCarousel .carousel-control-next {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.8;
+  transition: all 0.3s;
+}
+
+#heroCarousel .carousel-control-prev:hover,
+#heroCarousel .carousel-control-next:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 767px) {
+  #heroCarousel .carousel-control-prev,
+  #heroCarousel .carousel-control-next {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+#heroCarousel .carousel-control-prev {
+  left: 20px;
+}
+
+@media (max-width: 767px) {
+  #heroCarousel .carousel-control-prev {
+    left: 10px;
+  }
+}
+
+#heroCarousel .carousel-control-next {
+  right: 20px;
+}
+
+@media (max-width: 767px) {
+  #heroCarousel .carousel-control-next {
+    right: 10px;
+  }
+}
+
+#heroCarousel .carousel-control-prev-icon,
+#heroCarousel .carousel-control-next-icon {
+  width: 20px;
+  height: 20px;
+}
+
+#heroCarousel .carousel-indicators {
+  bottom: 40px;
+  margin-bottom: 0;
+  z-index: 10;
+}
+
+@media (max-width: 767px) {
+  #heroCarousel .carousel-indicators {
+    bottom: 30px;
+  }
+}
+
+#heroCarousel .carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: 2px solid transparent;
+  margin: 0 5px;
+  transition: all 0.3s;
+}
+
+#heroCarousel .carousel-indicators button.active {
+  background: var(--white);
+  border-color: var(--white);
+  width: 30px;
+  border-radius: 6px;
 }
 
 /* ===== Features CSS ===== */
